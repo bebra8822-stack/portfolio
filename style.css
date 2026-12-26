@@ -47,8 +47,14 @@ header .btn{min-height:44px;padding:0 18px}
 ul{list-style:none;padding:0;margin:0;width:100%}
 li{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:4px 18px;padding:13px 0;border-top:1.5px solid}
 .offer{background:var(--crane)}
-.offer p,.series .head p{font-size:19px}
+.offer p,.head p{font-size:19px}
 .offer .note{font-size:15px}
+
+.dom{background:#0e1214;color:var(--snow)}
+.dom .shot{background:#0e1214}
+.dom video{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.under{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between;margin-top:28px}
+.dom .btn{background:var(--crane);color:var(--pine)}
 
 .sites{background:var(--snow)}
 .big{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end;margin-block:44px 64px}
